@@ -64,19 +64,16 @@ coffee-shop-sales-analysis/
 │   └── Coffee_Shop_Analysis.ipynb
 ├── queries/
 │   ├── exploratory/
-│   │   └── Data_Exploration.sql
+│   │   └── exploration.sql
 │   └── final/
-│       ├── KPI_Analysis.sql
-│       ├── Product_Analysis.sql
-│       ├── Store_Analysis.sql
-│       └── Sales_Trends.sql
+│       ├── Analysis.sql
 ├── reports/
 │   ├── Excel_Analysis.xlsx
 │   └── Coffee_Shop_Sales.pbix
 ├── visuals/
 │   ├── charts/
 │   └── dashboard/
-│       └── dashboard_excel.png
+│       └── Dashboard_Excel.png
 ├── project_metadata.yml
 ├── .gitignore
 └── README.md
