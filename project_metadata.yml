@@ -1,0 +1,32 @@
+project:
+  title: "Coffee Shop Sales Analysis"
+  type:
+    - exploratory_data_analysis
+    - sql_analysis
+    - dashboard_visualization
+    - data_cleaning
+  status: "completed"
+  date_range:
+    start: "2023-01-01"
+    end: "2023-06-30"
+  dataset:
+    file: "data/raw/Coffee_Shop_Sales.csv"
+    rows: 149116
+    columns: 15
+  tools:
+    - Python
+    - pandas
+    - Jupyter Notebook
+    - SQL Server
+    - Excel
+    - Power BI Desktop
+  outputs:
+    - "reports/Project_Insights.pdf"
+    - "reports/Excel_Analysis.xlsx"
+    - "reports/Coffee_Shop_Dashboard.pbix"
+    - "visuals/dashboard/dashboard_preview.png"
+author:
+  name: "Daniel Mwangangi"
+  role: "Aspiring Data Analyst"
+  linkedin: ""
+  github: ""

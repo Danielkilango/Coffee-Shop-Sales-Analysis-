@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary / lock files
+*.tmp
+~$*
+
+# Keep raw data out of Git if it is private or too large.
+# Uncomment the next line if you do not have permission to publish the source CSV:
+# data/raw/*.csv
