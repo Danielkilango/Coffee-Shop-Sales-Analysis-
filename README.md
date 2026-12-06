@@ -56,15 +56,12 @@
 ```text
 coffee-shop-sales-analysis/
 ├── data/
-│   └── raw/
+│   └── processed/
 │       └── Coffee_Shop_Sales.csv
 ├── docs/
 │   ├── Business_Requirements.docx
-│   └── Data_Dictionary.md
 ├── notebooks/
 │   └── Coffee_Shop_Analysis.ipynb
-├── scripts/
-│   └── analyze_sales.py
 ├── queries/
 │   ├── exploratory/
 │   │   └── Data_Exploration.sql
@@ -74,13 +71,12 @@ coffee-shop-sales-analysis/
 │       ├── Store_Analysis.sql
 │       └── Sales_Trends.sql
 ├── reports/
-│   ├── Project_Insights.pdf
 │   ├── Excel_Analysis.xlsx
-│   └── Coffee_Shop_Dashboard.pbix
+│   └── Coffee_Shop_Sales.pbix
 ├── visuals/
 │   ├── charts/
 │   └── dashboard/
-│       └── dashboard_preview.png
+│       └── dashboard_excel.png
 ├── project_metadata.yml
 ├── .gitignore
 └── README.md
